@@ -1,4 +1,6 @@
 # kalivmtools
+
+![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg) ![Language](https://img.shields.io/badge/language-PowerShell-informational.svg) ![AI generated](https://img.shields.io/badge/AI-generated-8A2BE2.svg)
 ---
 ## Introduction
 
